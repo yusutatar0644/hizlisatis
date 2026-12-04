@@ -1,0 +1,13 @@
+Arayüz yazı tipi (tema.css @font-face "Inter"). Hızlı Satış Programı'nın arayüz yazı tipi
+(Tb.Font.UI = fonts:Inter#Inter) ile aynı dosyalardır; uzak yazı tipi isteği yoktur (Y2).
+
+Inter (Regular 400, Medium 500, SemiBold 600, Bold 700) — lisans: OFL-Inter.txt (SIL Open Font License 1.1)
+  kaynak: Avalonia.Fonts.Inter 12.1.2 (NuGet; lib/net10.0/Avalonia.Fonts.Inter.dll içindeki
+          /Assets/Inter-*.ttf kaynakları). Dosyalar değiştirilmemiştir. Ad tablolarında yalnız
+          Inter ve The Inter Project Authors geçer.
+  Inter-Regular.ttf  sha256 41ab0f707a2bfab8133ccdfcdab52282f5f79e5751f43a264805451c7bb95fb8
+  Inter-Medium.ttf   sha256 10d48331f5b3c7362ca357b00c17ac4863ad35199b13b0eceb0962c8c1ad7dc9
+  Inter-SemiBold.ttf sha256 e8cbc2b88bc4268237ff5e251776d3c54edcb14e015a9e66e4883bde4b55f13f
+  Inter-Bold.ttf     sha256 790c108befe859dac2ddbd20af3fbb6917c601b3d544c8a05761519f3b5508fe
+
+Regular ve Bold, Hızlı Satış'ın belge yazı tipiyle (Uygulama/Evrak/YaziTipleri) bayt bayt aynıdır.

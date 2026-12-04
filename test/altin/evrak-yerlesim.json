@@ -1,0 +1,585 @@
+[
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 0,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          },
+          {
+            "y": 54,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [],
+        "ilkKalem": null,
+        "kalemAdet": 0,
+        "sayfa": "Sayfa 1 / 1"
+      }
+    ]
+  },
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 8,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          },
+          {
+            "y": 102,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 8,
+        "sayfa": "Sayfa 1 / 1"
+      }
+    ]
+  },
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 29,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          },
+          {
+            "y": 228,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204,
+          210,
+          216,
+          222
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 29,
+        "sayfa": "Sayfa 1 / 1"
+      }
+    ]
+  },
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 30,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": false,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204,
+          210,
+          216,
+          222,
+          228
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 30,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": null,
+        "satirlarY": [],
+        "ilkKalem": null,
+        "kalemAdet": 0,
+        "sayfa": "Sayfa 2 / 2"
+      }
+    ]
+  },
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 38,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": false,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204,
+          210,
+          216,
+          222,
+          228,
+          234,
+          240,
+          246,
+          252,
+          258,
+          264,
+          270
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 37,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 13,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 0,
+        "satirlarY": [
+          7
+        ],
+        "ilkKalem": 37,
+        "kalemAdet": 1,
+        "sayfa": "Sayfa 2 / 2"
+      }
+    ]
+  },
+  {
+    "tip": "invoice",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 90,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": false,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204,
+          210,
+          216,
+          222,
+          228,
+          234,
+          240,
+          246,
+          252,
+          258,
+          264,
+          270
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 37,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": false,
+        "bantlar": [],
+        "tabloBaslikY": 0,
+        "satirlarY": [
+          7,
+          13,
+          19,
+          25,
+          31,
+          37,
+          43,
+          49,
+          55,
+          61,
+          67,
+          73,
+          79,
+          85,
+          91,
+          97,
+          103,
+          109,
+          115,
+          121,
+          127,
+          133,
+          139,
+          145,
+          151,
+          157,
+          163,
+          169,
+          175,
+          181,
+          187,
+          193,
+          199,
+          205,
+          211,
+          217,
+          223,
+          229,
+          235,
+          241,
+          247,
+          253,
+          259,
+          265,
+          271
+        ],
+        "ilkKalem": 37,
+        "kalemAdet": 45,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 55,
+            "h": 37
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 0,
+        "satirlarY": [
+          7,
+          13,
+          19,
+          25,
+          31,
+          37,
+          43,
+          49
+        ],
+        "ilkKalem": 82,
+        "kalemAdet": 8,
+        "sayfa": "Sayfa 3 / 3"
+      }
+    ]
+  },
+  {
+    "tip": "order",
+    "sayfaTipi": "A5",
+    "kalemSayisi": 25,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": false,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 22,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 25,
+            "h": 27
+          },
+          {
+            "y": 180,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 0,
+        "satirlarY": [
+          7,
+          13,
+          19
+        ],
+        "ilkKalem": 22,
+        "kalemAdet": 3,
+        "sayfa": "Sayfa 2 / 2"
+      }
+    ]
+  },
+  {
+    "tip": "despatch",
+    "sayfaTipi": "A4",
+    "kalemSayisi": 46,
+    "sayfalar": [
+      {
+        "baslik": true,
+        "kuyruk": false,
+        "bantlar": [
+          {
+            "y": 0,
+            "h": 47
+          }
+        ],
+        "tabloBaslikY": 47,
+        "satirlarY": [
+          54,
+          60,
+          66,
+          72,
+          78,
+          84,
+          90,
+          96,
+          102,
+          108,
+          114,
+          120,
+          126,
+          132,
+          138,
+          144,
+          150,
+          156,
+          162,
+          168,
+          174,
+          180,
+          186,
+          192,
+          198,
+          204,
+          210,
+          216,
+          222,
+          228,
+          234,
+          240,
+          246,
+          252,
+          258,
+          264,
+          270
+        ],
+        "ilkKalem": 0,
+        "kalemAdet": 37,
+        "sayfa": null
+      },
+      {
+        "baslik": false,
+        "kuyruk": true,
+        "bantlar": [
+          {
+            "y": 61,
+            "h": 27
+          },
+          {
+            "y": 267,
+            "h": 10
+          }
+        ],
+        "tabloBaslikY": 0,
+        "satirlarY": [
+          7,
+          13,
+          19,
+          25,
+          31,
+          37,
+          43,
+          49,
+          55
+        ],
+        "ilkKalem": 37,
+        "kalemAdet": 9,
+        "sayfa": "Sayfa 2 / 2"
+      }
+    ]
+  }
+]

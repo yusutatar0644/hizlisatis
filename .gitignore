@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+release/
+coverage/
+test-results/
+playwright-report/
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+build/Release/
+# Tanım dosyası kuruluma özgüdür (firma adresi …); depoya ve pakete girmez. Örneği: .env.ornek
+.env

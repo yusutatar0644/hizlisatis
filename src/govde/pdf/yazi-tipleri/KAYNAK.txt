@@ -1,0 +1,17 @@
+Belge PDF yazı tipi (src/lib/pdf: evrak, makbuz ve cari ekstre PDF'i).
+PDF'e gömülür; tarayıcının yazı tipi listesine yüklenmez, dış adres yoktur (G44).
+
+Inter (Regular, Bold) — lisans: OFL-Inter.txt (SIL Open Font License 1.1)
+  kaynak: masaüstü Ticari'nin arayüz yazı tipi paketi Avalonia.Fonts.Inter
+          12.1.2 (NuGet; lib/net10.0/Avalonia.Fonts.Inter.dll içindeki
+          /Assets/Inter-Regular.ttf ve /Assets/Inter-Bold.ttf kaynakları).
+          Dosyalar paketten bayt bayt çıkarılmıştır; değiştirilmemiştir.
+  Inter-Regular.ttf sha256 41ab0f707a2bfab8133ccdfcdab52282f5f79e5751f43a264805451c7bb95fb8
+  Inter-Bold.ttf    sha256 790c108befe859dac2ddbd20af3fbb6917c601b3d544c8a05761519f3b5508fe
+
+Alt küme: PDF'e yalnız kullanılan glifler gömülür. Paket dosyalarının glif
+uzunlukları çift sayı değildir; fontkit'in alt küme kodlayıcısı kısa loca
+biçiminde bunları bozar. Bu yüzden yükleyici (lib/pdf/yazi-tipi.ts
+`glifleriHizala`) bellekte her glifi 2 bayta hizalar; diskteki dosya değişmez.
+
+Doğrulama: iki dosyada Ç Ğ İ Ö Ş Ü ç ğ ı ö ş ü ve ₺ (U+20BA) glifi var.

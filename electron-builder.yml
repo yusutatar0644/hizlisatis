@@ -1,0 +1,57 @@
+# Windows x64 kurulum dosyası (docs/kilavuz/mimari.md §Paket, Y8). Güncelleme yayını yoktur:
+# `publish` boştur, güncelleyici bağımlılığı alınmaz.
+appId: hizlipos
+productName: HizliPOS
+copyright: HizliPOS
+directories:
+  output: release
+  buildResources: kaynak
+files:
+  - out/**
+  - package.json
+  - "!**/*.map"
+  # Yerel modüller hazır N-API ikilileriyle gelir (better-sqlite3 ve serialport
+  # `prebuilds/`). Geliştirme makinesinde derlenmiş ikili pakete girmez: Windows
+  # dışında üretilen kurulumda yanlış platformun ikilisi yüklenirdi.
+  - "!node_modules/@serialport/bindings-cpp/build/**"
+  - "!node_modules/@serialport/bindings-cpp/prebuilds/{android,darwin,linux}*/**"
+  - "!node_modules/better-sqlite3/prebuilds/{darwin,linux}*"
+  - "!node_modules/better-sqlite3/lib/{darwin,linux}*"
+asarUnpack:
+  - "**/*.node"
+# Tanım dosyasının örneği programın klasörüne konur; gerçek `.env` pakete girmez (kuruluma özgüdür).
+extraFiles:
+  - from: .env.ornek
+    to: .env.ornek
+extraResources:
+  - from: build/Release/winspool.node
+    to: winspool.node
+    filter: ["**/*"]
+npmRebuild: false
+nodeGypRebuild: false
+publish: null
+electronUpdaterCompatibility: null
+win:
+  icon: kaynak/icon.png
+  target:
+    - target: nsis
+      arch: [x64]
+  executableName: HizliPOS
+  legalTrademarks: HizliPOS
+  signAndEditExecutable: true
+  forceCodeSigning: false
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: HizliPOS
+  uninstallDisplayName: HizliPOS
+  artifactName: HizliPOS-Kurulum-${version}.${ext}
+  # Kaldırmada %APPDATA%/HizliPOS (hizlipos.db) silinmez (Y4).
+  deleteAppDataOnUninstall: false
+  # Fark paketi (blockmap) yalnız güncelleme indirmesine yarar; HizliPOS güncelleme indirmez (Y8).
+  differentialPackage: false
+  include: kaynak/kurulum.nsh

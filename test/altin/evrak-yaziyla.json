@@ -1,0 +1,58 @@
+[
+  {
+    "tutar": 0,
+    "yazi": "Sıfır TL"
+  },
+  {
+    "tutar": 1,
+    "yazi": "Bir TL"
+  },
+  {
+    "tutar": 10.075,
+    "yazi": "On TL Sekiz Kr"
+  },
+  {
+    "tutar": 1.005,
+    "yazi": "Bir TL Bir Kr"
+  },
+  {
+    "tutar": 0.435,
+    "yazi": "Sıfır TL KırkDört Kr"
+  },
+  {
+    "tutar": 1250,
+    "yazi": "BinİkiYüzElli TL"
+  },
+  {
+    "tutar": 1250.75,
+    "yazi": "BinİkiYüzElli TL YetmişBeş Kr"
+  },
+  {
+    "tutar": -5.5,
+    "yazi": "Eksi Beş TL Elli Kr"
+  },
+  {
+    "tutar": 1001,
+    "yazi": "BinBir TL"
+  },
+  {
+    "tutar": 2000000,
+    "yazi": "İkiMilyon TL"
+  },
+  {
+    "tutar": 123456789.99,
+    "yazi": "YüzYirmiÜçMilyonDörtYüzElliAltıBinYediYüzSeksenDokuz TL DoksanDokuz Kr"
+  },
+  {
+    "tutar": 999999.99,
+    "yazi": "DokuzYüzDoksanDokuzBinDokuzYüzDoksanDokuz TL DoksanDokuz Kr"
+  },
+  {
+    "tutar": 100,
+    "yazi": "Yüz TL"
+  },
+  {
+    "tutar": 1000000,
+    "yazi": "BirMilyon TL"
+  }
+]

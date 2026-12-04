@@ -1,0 +1,3 @@
+#!/bin/sh
+# Y9: commit mesajında eski marka adı geçmez.
+exec node "$(git rev-parse --show-toplevel)/araclar/marka-bekcisi.mjs" --mesaj "$1"

@@ -1,0 +1,25 @@
+Fiş ve rulo belge glif yazı tipleri (etiket kılavuzu "Rulo belge (fiş satır
+modeli)" → "Ortak çizim kuralı"). Ticari ve Mobil'de bu klasör birebir aynıdır.
+Dosyalar resmî sürüm paketlerinden alınmış, glif/ad tablosu değiştirilmeden
+yalnız WOFF2 biçimine çevrilmiştir (fontTools + brotli). Alt küme yoktur.
+
+DejaVu Sans Mono 2.37 — lisans: LICENSE-DejaVu.txt (Bitstream Vera + DejaVu
+değişiklikleri kamu malı; Arev glifleri)
+  kaynak: https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2
+          sha256 fa9ca4d13871dd122f61258a80d01751d603b4d3ee14095d65453b4e846e17d7
+  ttf/DejaVuSansMono.ttf       sha256 b4a6c3e4faab8773f4ff761d56451646409f29abedd68f05d38c2df667d3c582
+    → DejaVuSansMono.woff2      sha256 6593e87bd877dd5dcd7d53539e39c6ad3a1dc865ac864e54222bbd4be0847a07
+  ttf/DejaVuSansMono-Bold.ttf  sha256 bce60f1b4421acd9ea51ba6623d7024ecbe6817a953e3654df62a5e6bdf8f769
+    → DejaVuSansMono-Bold.woff2 sha256 4b7390f4dd6e5f7ae7c27d30f7487d39d23287805eeff2a6e693ac3ecc4ff66b
+
+Noto Sans Mono 2.014 (hinted) — lisans: OFL-NotoSansMono.txt (SIL Open Font
+License 1.1; ayrılmış yazı tipi adı yok)
+  kaynak: https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSansMono-v2.014/NotoSansMono-v2.014.zip
+          sha256 090cf6c5e03f337a755630ca888b1fef463e64ae7b33ee134e9309c05f978732
+  NotoSansMono/hinted/ttf/NotoSansMono-Regular.ttf sha256 65b5e2b2c4a1fba9ae8be1f026cb35b03dcb8886d9b2a4147054fde12f7e767d
+    → NotoSansMono-Regular.woff2 sha256 79de2d7d0042e71fdd02234c90991249aa91f6639a99b9927cf3a9503da99b63
+  NotoSansMono/hinted/ttf/NotoSansMono-Bold.ttf    sha256 a21ea0ba6ea49fda7b34ca39a504b487f1130885d36e1a4f9f4255b3ba6994bc
+    → NotoSansMono-Bold.woff2    sha256 33063c820e9960e3d2040f5d1339cb175798d1547c08a88e76cbd78745e54829
+
+Doğrulama: dört dosyada Ç Ğ İ Ö Ş Ü ç ğ ı ö ş ü ve ₺ (U+20BA) glifi var;
+bütün gliflerin avansı eşit (DejaVu 1233/2048, Noto 600/1000 em).

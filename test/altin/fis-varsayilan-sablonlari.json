@@ -1,0 +1,678 @@
+{
+ "satis": {
+  "genislikMm": 80,
+  "header": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "SATIŞ FİŞİ",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADI]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADRES]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_IL_ILCE]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tel: [MAGAZA_TELEFON]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tarih: [TARIH]",
+     "sag": "[SAAT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Fiş No: [FIS_NO]",
+     "sag": "[KASIYER_ADI]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "content": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "[URUN_ADI]",
+     "sag": "[SATIR_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "  [ADET] [BIRIM] x [BIRIM_FIYAT]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "footer": {
+   "satirlar": [
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "ARA TOPLAM",
+     "sag": "[ARA_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "KDV",
+     "sag": "[KDV_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "VergiKirilimi",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "TOPLAM",
+     "sag": "[TOPLAM] [PARA_BIRIMI]",
+     "hizalama": "Sol",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "NAKİT",
+     "sag": "[NAKIT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "KART",
+     "sag": "[KART]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Teşekkür ederiz!",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Bosluk",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  }
+ },
+ "iade": {
+  "genislikMm": 80,
+  "header": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "İADE FİŞİ",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADI]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADRES]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_IL_ILCE]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tel: [MAGAZA_TELEFON]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tarih: [TARIH]",
+     "sag": "[SAAT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Fiş No: [FIS_NO]",
+     "sag": "[KASIYER_ADI]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "content": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "[URUN_ADI]",
+     "sag": "[SATIR_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "  [ADET] [BIRIM] x [BIRIM_FIYAT]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "footer": {
+   "satirlar": [
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "ARA TOPLAM",
+     "sag": "[ARA_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "KDV",
+     "sag": "[KDV_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "VergiKirilimi",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "TOPLAM",
+     "sag": "[TOPLAM] [PARA_BIRIMI]",
+     "hizalama": "Sol",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "NAKİT",
+     "sag": "[NAKIT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "KART",
+     "sag": "[KART]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Teşekkür ederiz!",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Bosluk",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  }
+ },
+ "aski": {
+  "genislikMm": 80,
+  "header": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "ASKI FİŞİ",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADI]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "ASKI NO: [ASKI_NO]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tarih: [TARIH]",
+     "sag": "[SAAT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Müşteri: [MUSTERI_ADI]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tel: [MUSTERI_TELEFON]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Not: [ASKI_ACIKLAMA]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "content": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "[URUN_ADI]",
+     "sag": "[SATIR_TOPLAM]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "  [ADET] [BIRIM] x [BIRIM_FIYAT]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "footer": {
+   "satirlar": [
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "TOPLAM",
+     "sag": "[TOPLAM] [PARA_BIRIMI]",
+     "hizalama": "Sol",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Bu fiş satış belgesi değildir.",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Bosluk",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  }
+ },
+ "degisim": {
+  "genislikMm": 80,
+  "header": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "DEĞİŞİM FİŞİ",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADI]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_ADRES]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[MAGAZA_IL_ILCE]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tel: [MAGAZA_TELEFON]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Tarih: [TARIH]",
+     "sag": "[SAAT]",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "BELGE NO",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "[FIS_NO]",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": true,
+     "buyuk": true
+    },
+    {
+     "tip": "Barkod",
+     "sol": "#[FIS_NO]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "content": {
+   "satirlar": [
+    {
+     "tip": "Metin",
+     "sol": "[URUN_ADI]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "  [ADET] [BIRIM]",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  },
+  "footer": {
+   "satirlar": [
+    {
+     "tip": "Ayrac",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Bu fiş satış belgesi değildir.",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Değişimde bu fişi getiriniz.",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Metin",
+     "sol": "Teşekkür ederiz!",
+     "sag": "",
+     "hizalama": "Orta",
+     "kalin": false,
+     "buyuk": false
+    },
+    {
+     "tip": "Bosluk",
+     "sol": "",
+     "sag": "",
+     "hizalama": "Sol",
+     "kalin": false,
+     "buyuk": false
+    }
+   ]
+  }
+ }
+}

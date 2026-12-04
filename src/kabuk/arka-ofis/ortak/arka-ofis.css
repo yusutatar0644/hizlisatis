@@ -1,0 +1,10 @@
+/* Arka ofis ortak sınıfları (bileşen setinde karşılığı olmayan küçük durumlar). */
+.tb-menu-oge:hover:not(:disabled) {
+  background: var(--tb-control-hover);
+}
+.ao-izgara-kutu {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--tb-accent);
+  cursor: pointer;
+}

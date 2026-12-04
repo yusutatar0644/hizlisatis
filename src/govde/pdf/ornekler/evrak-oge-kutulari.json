@@ -1,0 +1,2874 @@
+{
+ "aciklama": "Belge önizleme planı §3 eşlik örneği: tasarım + kalem sayısı → öğe kutuları (SAYFANIN sol üstünden mm). Beklenen kutular masaüstü EvrakYerlesimi.cs/EvrakCizici.cs kurallarının bağımsız uygulamasıyla hesaplandı; tasarımlar masaüstü Tests/Altin/evrak-varsayilan-tasarimlar.json. Web (lib/pdf/yerlesim.test.ts) ve masaüstü aynı dosyayı ±0,1 mm ile okur.",
+ "durumlar": [
+  {
+   "tip": "invoice",
+   "kalemSayisi": 30,
+   "tasarim": {
+    "evrak": "invoice",
+    "sayfaTipi": "A4",
+    "kenarUstMm": 10,
+    "kenarAltMm": 10,
+    "kenarSolMm": 10,
+    "kenarSagMm": 10,
+    "bantlar": {
+     "baslik": {
+      "yukMm": 47,
+      "elemanlar": [
+       {
+        "id": "v1",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 1,
+        "w": 95,
+        "h": 8,
+        "fontPt": 14,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v2",
+        "tur": "metin",
+        "metin": "Tel/Vergi bilgileri mağaza kartından gelir",
+        "x": 0,
+        "y": 9,
+        "w": 95,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v3",
+        "tur": "alan",
+        "alan": "belgeAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 110,
+        "y": 0,
+        "w": 80,
+        "h": 9,
+        "fontPt": 17,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v4",
+        "tur": "alan",
+        "alan": "belgeNo",
+        "onEk": "Belge No: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 10,
+        "w": 80,
+        "h": 5,
+        "fontPt": 9,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v5",
+        "tur": "alan",
+        "alan": "tarih",
+        "onEk": "Tarih: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 15.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v6",
+        "tur": "alan",
+        "alan": "vade",
+        "onEk": "Vade: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 20.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v7",
+        "tur": "kutu",
+        "x": 0,
+        "y": 16,
+        "w": 100,
+        "h": 26,
+        "kalinlikMm": 0.3,
+        "renk": "#cbd5e1",
+        "dolgu": "#f8fafc",
+        "koseMm": 1.5
+       },
+       {
+        "id": "v8",
+        "tur": "metin",
+        "metin": "SAYIN",
+        "x": 3,
+        "y": 18,
+        "w": 40,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v9",
+        "tur": "alan",
+        "alan": "cariUnvan",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 22,
+        "w": 94,
+        "h": 5.5,
+        "fontPt": 10,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v10",
+        "tur": "alan",
+        "alan": "cariAdres",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 27.5,
+        "w": 94,
+        "h": 5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v11",
+        "tur": "alan",
+        "alan": "cariVkn",
+        "onEk": "VKN/TC: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 32.5,
+        "w": 45,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v12",
+        "tur": "alan",
+        "alan": "cariVergiDairesi",
+        "onEk": "V.D.: ",
+        "sonEk": "",
+        "x": 50,
+        "y": 32.5,
+        "w": 47,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v13",
+        "tur": "alan",
+        "alan": "cariTel",
+        "onEk": "Tel: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 37,
+        "w": 94,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v14",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 44.5,
+        "w": 190,
+        "h": 0.6,
+        "renk": "#16a34a"
+       }
+      ]
+     },
+     "toplam": {
+      "yukMm": 37,
+      "elemanlar": [
+       {
+        "id": "v15",
+        "tur": "alan",
+        "alan": "genelToplamYaziyla",
+        "onEk": "Yalnız: ",
+        "sonEk": "",
+        "x": 0,
+        "y": 2,
+        "w": 105,
+        "h": 5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v16",
+        "tur": "alan",
+        "alan": "belgeNotu",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 8,
+        "w": 105,
+        "h": 14,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v17",
+        "tur": "metin",
+        "metin": "Ara Toplam",
+        "x": 120,
+        "y": 1,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v18",
+        "tur": "alan",
+        "alan": "araToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 1,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v19",
+        "tur": "metin",
+        "metin": "İskonto",
+        "x": 120,
+        "y": 6.5,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v20",
+        "tur": "alan",
+        "alan": "iskonto",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 6.5,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v21",
+        "tur": "metin",
+        "metin": "KDV",
+        "x": 120,
+        "y": 12,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v22",
+        "tur": "alan",
+        "alan": "kdv",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 12,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v23",
+        "tur": "cizgi",
+        "x": 120,
+        "y": 18,
+        "w": 70,
+        "h": 0.4,
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v24",
+        "tur": "metin",
+        "metin": "GENEL TOPLAM",
+        "x": 110,
+        "y": 19.5,
+        "w": 45,
+        "h": 6,
+        "fontPt": 9.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v25",
+        "tur": "alan",
+        "alan": "genelToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 19.5,
+        "w": 33,
+        "h": 6,
+        "fontPt": 11,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v26",
+        "tur": "metin",
+        "metin": "Ödenen",
+        "x": 120,
+        "y": 26.5,
+        "w": 35,
+        "h": 4.5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v27",
+        "tur": "alan",
+        "alan": "odenen",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 26.5,
+        "w": 33,
+        "h": 4.5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v28",
+        "tur": "metin",
+        "metin": "Kalan",
+        "x": 120,
+        "y": 31,
+        "w": 35,
+        "h": 4.5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v29",
+        "tur": "alan",
+        "alan": "kalan",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 31,
+        "w": 33,
+        "h": 4.5,
+        "fontPt": 7.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       }
+      ]
+     },
+     "dipnot": {
+      "yukMm": 10,
+      "elemanlar": [
+       {
+        "id": "v30",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 1,
+        "w": 190,
+        "h": 0.2,
+        "renk": "#e2e8f0"
+       },
+       {
+        "id": "v31",
+        "tur": "alan",
+        "alan": "sayfa",
+        "onEk": "",
+        "sonEk": "",
+        "x": 160,
+        "y": 3,
+        "w": 30,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v32",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": " — bu belge elektronik ortamda oluşturulmuştur.",
+        "x": 0,
+        "y": 3,
+        "w": 120,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       }
+      ]
+     }
+    },
+    "tablo": {
+     "kolonlar": [
+      {
+       "id": "v33",
+       "alan": "sira",
+       "baslik": "#",
+       "genislikMm": 8,
+       "hiza": "orta"
+      },
+      {
+       "id": "v34",
+       "alan": "kod",
+       "baslik": "Kod",
+       "genislikMm": 22,
+       "hiza": "sol"
+      },
+      {
+       "id": "v35",
+       "alan": "ad",
+       "baslik": "Ürün / Açıklama",
+       "genislikMm": 61,
+       "hiza": "sol"
+      },
+      {
+       "id": "v36",
+       "alan": "miktar",
+       "baslik": "Miktar",
+       "genislikMm": 15,
+       "hiza": "sag"
+      },
+      {
+       "id": "v37",
+       "alan": "birim",
+       "baslik": "Birim",
+       "genislikMm": 12,
+       "hiza": "orta"
+      },
+      {
+       "id": "v38",
+       "alan": "birimFiyat",
+       "baslik": "B.Fiyat",
+       "genislikMm": 22,
+       "hiza": "sag"
+      },
+      {
+       "id": "v39",
+       "alan": "kdvOran",
+       "baslik": "KDV %",
+       "genislikMm": 12,
+       "hiza": "sag"
+      },
+      {
+       "id": "v40",
+       "alan": "tutar",
+       "baslik": "Tutar",
+       "genislikMm": 26,
+       "hiza": "sag"
+      }
+     ],
+     "baslikYukMm": 7,
+     "satirYukMm": 6,
+     "baslikFontPt": 7.5,
+     "satirFontPt": 7.5,
+     "izgara": true,
+     "baslikArkaplan": "#f1f5f9"
+    }
+   },
+   "sayfalar": [
+    {
+     "sayfa": "Sayfa 1 / 2",
+     "ogeler": [
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 0,
+       "x": 10,
+       "y": 11,
+       "w": 95,
+       "h": 8
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 1,
+       "x": 10,
+       "y": 19,
+       "w": 95,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 2,
+       "x": 120,
+       "y": 10,
+       "w": 80,
+       "h": 9
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 3,
+       "x": 120,
+       "y": 20,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 4,
+       "x": 120,
+       "y": 25.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 5,
+       "x": 120,
+       "y": 30.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 6,
+       "x": 10,
+       "y": 26,
+       "w": 100,
+       "h": 26
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 7,
+       "x": 13,
+       "y": 28,
+       "w": 40,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 8,
+       "x": 13,
+       "y": 32,
+       "w": 94,
+       "h": 5.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 9,
+       "x": 13,
+       "y": 37.5,
+       "w": 94,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 10,
+       "x": 13,
+       "y": 42.5,
+       "w": 45,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 11,
+       "x": 60,
+       "y": 42.5,
+       "w": 47,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 12,
+       "x": 13,
+       "y": 47,
+       "w": 94,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 13,
+       "x": 10,
+       "y": 54.5,
+       "w": 190,
+       "h": 0.6
+      },
+      {
+       "tur": "tabloBaslik",
+       "x": 10,
+       "y": 57,
+       "w": 178,
+       "h": 7.6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 0,
+       "x": 10,
+       "y": 64,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 1,
+       "x": 10,
+       "y": 70,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 2,
+       "x": 10,
+       "y": 76,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 3,
+       "x": 10,
+       "y": 82,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 4,
+       "x": 10,
+       "y": 88,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 5,
+       "x": 10,
+       "y": 94,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 6,
+       "x": 10,
+       "y": 100,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 7,
+       "x": 10,
+       "y": 106,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 8,
+       "x": 10,
+       "y": 112,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 9,
+       "x": 10,
+       "y": 118,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 10,
+       "x": 10,
+       "y": 124,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 11,
+       "x": 10,
+       "y": 130,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 12,
+       "x": 10,
+       "y": 136,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 13,
+       "x": 10,
+       "y": 142,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 14,
+       "x": 10,
+       "y": 148,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 15,
+       "x": 10,
+       "y": 154,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 16,
+       "x": 10,
+       "y": 160,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 17,
+       "x": 10,
+       "y": 166,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 18,
+       "x": 10,
+       "y": 172,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 19,
+       "x": 10,
+       "y": 178,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 20,
+       "x": 10,
+       "y": 184,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 21,
+       "x": 10,
+       "y": 190,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 22,
+       "x": 10,
+       "y": 196,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 23,
+       "x": 10,
+       "y": 202,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 24,
+       "x": 10,
+       "y": 208,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 25,
+       "x": 10,
+       "y": 214,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 26,
+       "x": 10,
+       "y": 220,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 27,
+       "x": 10,
+       "y": 226,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 28,
+       "x": 10,
+       "y": 232,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 29,
+       "x": 10,
+       "y": 238,
+       "w": 178,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "sayfa": "Sayfa 2 / 2",
+     "ogeler": [
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 0,
+       "x": 10,
+       "y": 12,
+       "w": 105,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 1,
+       "x": 10,
+       "y": 18,
+       "w": 105,
+       "h": 14
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 2,
+       "x": 130,
+       "y": 11,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 3,
+       "x": 167,
+       "y": 11,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 4,
+       "x": 130,
+       "y": 16.5,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 5,
+       "x": 167,
+       "y": 16.5,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 6,
+       "x": 130,
+       "y": 22,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 7,
+       "x": 167,
+       "y": 22,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 8,
+       "x": 130,
+       "y": 28,
+       "w": 70,
+       "h": 0.4
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 9,
+       "x": 120,
+       "y": 29.5,
+       "w": 45,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 10,
+       "x": 167,
+       "y": 29.5,
+       "w": 33,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 11,
+       "x": 130,
+       "y": 36.5,
+       "w": 35,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 12,
+       "x": 167,
+       "y": 36.5,
+       "w": 33,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 13,
+       "x": 130,
+       "y": 41,
+       "w": 35,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 14,
+       "x": 167,
+       "y": 41,
+       "w": 33,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 0,
+       "x": 10,
+       "y": 278,
+       "w": 190,
+       "h": 0.2
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 1,
+       "x": 170,
+       "y": 280,
+       "w": 30,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 2,
+       "x": 10,
+       "y": 280,
+       "w": 120,
+       "h": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tip": "order",
+   "kalemSayisi": 25,
+   "tasarim": {
+    "evrak": "order",
+    "sayfaTipi": "A5",
+    "kenarUstMm": 10,
+    "kenarAltMm": 10,
+    "kenarSolMm": 10,
+    "kenarSagMm": 10,
+    "bantlar": {
+     "baslik": {
+      "yukMm": 47,
+      "elemanlar": [
+       {
+        "id": "v1",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 1,
+        "w": 95,
+        "h": 8,
+        "fontPt": 14,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v2",
+        "tur": "metin",
+        "metin": "Tel/Vergi bilgileri mağaza kartından gelir",
+        "x": 0,
+        "y": 9,
+        "w": 95,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v3",
+        "tur": "alan",
+        "alan": "belgeAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 110,
+        "y": 0,
+        "w": 80,
+        "h": 9,
+        "fontPt": 17,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v4",
+        "tur": "alan",
+        "alan": "belgeNo",
+        "onEk": "Belge No: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 10,
+        "w": 80,
+        "h": 5,
+        "fontPt": 9,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v5",
+        "tur": "alan",
+        "alan": "tarih",
+        "onEk": "Tarih: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 15.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v6",
+        "tur": "alan",
+        "alan": "vade",
+        "onEk": "Vade: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 20.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v7",
+        "tur": "kutu",
+        "x": 0,
+        "y": 16,
+        "w": 100,
+        "h": 26,
+        "kalinlikMm": 0.3,
+        "renk": "#cbd5e1",
+        "dolgu": "#f8fafc",
+        "koseMm": 1.5
+       },
+       {
+        "id": "v8",
+        "tur": "metin",
+        "metin": "SAYIN",
+        "x": 3,
+        "y": 18,
+        "w": 40,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v9",
+        "tur": "alan",
+        "alan": "cariUnvan",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 22,
+        "w": 94,
+        "h": 5.5,
+        "fontPt": 10,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v10",
+        "tur": "alan",
+        "alan": "cariAdres",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 27.5,
+        "w": 94,
+        "h": 5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v11",
+        "tur": "alan",
+        "alan": "cariVkn",
+        "onEk": "VKN/TC: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 32.5,
+        "w": 45,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v12",
+        "tur": "alan",
+        "alan": "cariVergiDairesi",
+        "onEk": "V.D.: ",
+        "sonEk": "",
+        "x": 50,
+        "y": 32.5,
+        "w": 47,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v13",
+        "tur": "alan",
+        "alan": "cariTel",
+        "onEk": "Tel: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 37,
+        "w": 94,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v14",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 44.5,
+        "w": 190,
+        "h": 0.6,
+        "renk": "#16a34a"
+       }
+      ]
+     },
+     "toplam": {
+      "yukMm": 27,
+      "elemanlar": [
+       {
+        "id": "v15",
+        "tur": "alan",
+        "alan": "genelToplamYaziyla",
+        "onEk": "Yalnız: ",
+        "sonEk": "",
+        "x": 0,
+        "y": 2,
+        "w": 105,
+        "h": 5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v16",
+        "tur": "alan",
+        "alan": "belgeNotu",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 8,
+        "w": 105,
+        "h": 14,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v17",
+        "tur": "metin",
+        "metin": "Ara Toplam",
+        "x": 120,
+        "y": 1,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v18",
+        "tur": "alan",
+        "alan": "araToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 1,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v19",
+        "tur": "metin",
+        "metin": "İskonto",
+        "x": 120,
+        "y": 6.5,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v20",
+        "tur": "alan",
+        "alan": "iskonto",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 6.5,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v21",
+        "tur": "metin",
+        "metin": "KDV",
+        "x": 120,
+        "y": 12,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v22",
+        "tur": "alan",
+        "alan": "kdv",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 12,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v23",
+        "tur": "cizgi",
+        "x": 120,
+        "y": 18,
+        "w": 70,
+        "h": 0.4,
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v24",
+        "tur": "metin",
+        "metin": "GENEL TOPLAM",
+        "x": 110,
+        "y": 19.5,
+        "w": 45,
+        "h": 6,
+        "fontPt": 9.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v25",
+        "tur": "alan",
+        "alan": "genelToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 19.5,
+        "w": 33,
+        "h": 6,
+        "fontPt": 11,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       }
+      ]
+     },
+     "dipnot": {
+      "yukMm": 10,
+      "elemanlar": [
+       {
+        "id": "v26",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 1,
+        "w": 190,
+        "h": 0.2,
+        "renk": "#e2e8f0"
+       },
+       {
+        "id": "v27",
+        "tur": "alan",
+        "alan": "sayfa",
+        "onEk": "",
+        "sonEk": "",
+        "x": 160,
+        "y": 3,
+        "w": 30,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v28",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": " — bu belge elektronik ortamda oluşturulmuştur.",
+        "x": 0,
+        "y": 3,
+        "w": 120,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       }
+      ]
+     }
+    },
+    "tablo": {
+     "kolonlar": [
+      {
+       "id": "v29",
+       "alan": "sira",
+       "baslik": "#",
+       "genislikMm": 8,
+       "hiza": "orta"
+      },
+      {
+       "id": "v30",
+       "alan": "kod",
+       "baslik": "Kod",
+       "genislikMm": 22,
+       "hiza": "sol"
+      },
+      {
+       "id": "v31",
+       "alan": "ad",
+       "baslik": "Ürün / Açıklama",
+       "genislikMm": 61,
+       "hiza": "sol"
+      },
+      {
+       "id": "v32",
+       "alan": "miktar",
+       "baslik": "Miktar",
+       "genislikMm": 15,
+       "hiza": "sag"
+      },
+      {
+       "id": "v33",
+       "alan": "birim",
+       "baslik": "Birim",
+       "genislikMm": 12,
+       "hiza": "orta"
+      },
+      {
+       "id": "v34",
+       "alan": "birimFiyat",
+       "baslik": "B.Fiyat",
+       "genislikMm": 22,
+       "hiza": "sag"
+      },
+      {
+       "id": "v35",
+       "alan": "kdvOran",
+       "baslik": "KDV %",
+       "genislikMm": 12,
+       "hiza": "sag"
+      },
+      {
+       "id": "v36",
+       "alan": "tutar",
+       "baslik": "Tutar",
+       "genislikMm": 26,
+       "hiza": "sag"
+      }
+     ],
+     "baslikYukMm": 7,
+     "satirYukMm": 6,
+     "baslikFontPt": 7.5,
+     "satirFontPt": 7.5,
+     "izgara": true,
+     "baslikArkaplan": "#f1f5f9"
+    }
+   },
+   "sayfalar": [
+    {
+     "sayfa": "Sayfa 1 / 2",
+     "ogeler": [
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 0,
+       "x": 10,
+       "y": 11,
+       "w": 95,
+       "h": 8
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 1,
+       "x": 10,
+       "y": 19,
+       "w": 95,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 2,
+       "x": 120,
+       "y": 10,
+       "w": 80,
+       "h": 9
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 3,
+       "x": 120,
+       "y": 20,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 4,
+       "x": 120,
+       "y": 25.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 5,
+       "x": 120,
+       "y": 30.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 6,
+       "x": 10,
+       "y": 26,
+       "w": 100,
+       "h": 26
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 7,
+       "x": 13,
+       "y": 28,
+       "w": 40,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 8,
+       "x": 13,
+       "y": 32,
+       "w": 94,
+       "h": 5.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 9,
+       "x": 13,
+       "y": 37.5,
+       "w": 94,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 10,
+       "x": 13,
+       "y": 42.5,
+       "w": 45,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 11,
+       "x": 60,
+       "y": 42.5,
+       "w": 47,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 12,
+       "x": 13,
+       "y": 47,
+       "w": 94,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 13,
+       "x": 10,
+       "y": 54.5,
+       "w": 190,
+       "h": 0.6
+      },
+      {
+       "tur": "tabloBaslik",
+       "x": 10,
+       "y": 57,
+       "w": 178,
+       "h": 7.6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 0,
+       "x": 10,
+       "y": 64,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 1,
+       "x": 10,
+       "y": 70,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 2,
+       "x": 10,
+       "y": 76,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 3,
+       "x": 10,
+       "y": 82,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 4,
+       "x": 10,
+       "y": 88,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 5,
+       "x": 10,
+       "y": 94,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 6,
+       "x": 10,
+       "y": 100,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 7,
+       "x": 10,
+       "y": 106,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 8,
+       "x": 10,
+       "y": 112,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 9,
+       "x": 10,
+       "y": 118,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 10,
+       "x": 10,
+       "y": 124,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 11,
+       "x": 10,
+       "y": 130,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 12,
+       "x": 10,
+       "y": 136,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 13,
+       "x": 10,
+       "y": 142,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 14,
+       "x": 10,
+       "y": 148,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 15,
+       "x": 10,
+       "y": 154,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 16,
+       "x": 10,
+       "y": 160,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 17,
+       "x": 10,
+       "y": 166,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 18,
+       "x": 10,
+       "y": 172,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 19,
+       "x": 10,
+       "y": 178,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 20,
+       "x": 10,
+       "y": 184,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 21,
+       "x": 10,
+       "y": 190,
+       "w": 178,
+       "h": 6
+      }
+     ]
+    },
+    {
+     "sayfa": "Sayfa 2 / 2",
+     "ogeler": [
+      {
+       "tur": "tabloBaslik",
+       "x": 10,
+       "y": 10,
+       "w": 178,
+       "h": 7.6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 22,
+       "x": 10,
+       "y": 17,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 23,
+       "x": 10,
+       "y": 23,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "kalemSatiri",
+       "kalem": 24,
+       "x": 10,
+       "y": 29,
+       "w": 178,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 0,
+       "x": 10,
+       "y": 37,
+       "w": 105,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 1,
+       "x": 10,
+       "y": 43,
+       "w": 105,
+       "h": 14
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 2,
+       "x": 130,
+       "y": 36,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 3,
+       "x": 167,
+       "y": 36,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 4,
+       "x": 130,
+       "y": 41.5,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 5,
+       "x": 167,
+       "y": 41.5,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 6,
+       "x": 130,
+       "y": 47,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 7,
+       "x": 167,
+       "y": 47,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 8,
+       "x": 130,
+       "y": 53,
+       "w": 70,
+       "h": 0.4
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 9,
+       "x": 120,
+       "y": 54.5,
+       "w": 45,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 10,
+       "x": 167,
+       "y": 54.5,
+       "w": 33,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 0,
+       "x": 10,
+       "y": 191,
+       "w": 190,
+       "h": 0.2
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 1,
+       "x": 170,
+       "y": 193,
+       "w": 30,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 2,
+       "x": 10,
+       "y": 193,
+       "w": 120,
+       "h": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tip": "offer",
+   "kalemSayisi": 0,
+   "tasarim": {
+    "evrak": "offer",
+    "sayfaTipi": "A4",
+    "kenarUstMm": 10,
+    "kenarAltMm": 10,
+    "kenarSolMm": 10,
+    "kenarSagMm": 10,
+    "bantlar": {
+     "baslik": {
+      "yukMm": 47,
+      "elemanlar": [
+       {
+        "id": "v1",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 1,
+        "w": 95,
+        "h": 8,
+        "fontPt": 14,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v2",
+        "tur": "metin",
+        "metin": "Tel/Vergi bilgileri mağaza kartından gelir",
+        "x": 0,
+        "y": 9,
+        "w": 95,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v3",
+        "tur": "alan",
+        "alan": "belgeAdi",
+        "onEk": "",
+        "sonEk": "",
+        "x": 110,
+        "y": 0,
+        "w": 80,
+        "h": 9,
+        "fontPt": 17,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v4",
+        "tur": "alan",
+        "alan": "belgeNo",
+        "onEk": "Belge No: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 10,
+        "w": 80,
+        "h": 5,
+        "fontPt": 9,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v5",
+        "tur": "alan",
+        "alan": "tarih",
+        "onEk": "Tarih: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 15.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v6",
+        "tur": "alan",
+        "alan": "vade",
+        "onEk": "Geçerlilik: ",
+        "sonEk": "",
+        "x": 110,
+        "y": 20.5,
+        "w": 80,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v7",
+        "tur": "kutu",
+        "x": 0,
+        "y": 16,
+        "w": 100,
+        "h": 26,
+        "kalinlikMm": 0.3,
+        "renk": "#cbd5e1",
+        "dolgu": "#f8fafc",
+        "koseMm": 1.5
+       },
+       {
+        "id": "v8",
+        "tur": "metin",
+        "metin": "SAYIN",
+        "x": 3,
+        "y": 18,
+        "w": 40,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v9",
+        "tur": "alan",
+        "alan": "cariUnvan",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 22,
+        "w": 94,
+        "h": 5.5,
+        "fontPt": 10,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v10",
+        "tur": "alan",
+        "alan": "cariAdres",
+        "onEk": "",
+        "sonEk": "",
+        "x": 3,
+        "y": 27.5,
+        "w": 94,
+        "h": 5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v11",
+        "tur": "alan",
+        "alan": "cariVkn",
+        "onEk": "VKN/TC: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 32.5,
+        "w": 45,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v12",
+        "tur": "alan",
+        "alan": "cariVergiDairesi",
+        "onEk": "V.D.: ",
+        "sonEk": "",
+        "x": 50,
+        "y": 32.5,
+        "w": 47,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v13",
+        "tur": "alan",
+        "alan": "cariTel",
+        "onEk": "Tel: ",
+        "sonEk": "",
+        "x": 3,
+        "y": 37,
+        "w": 94,
+        "h": 4.5,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v14",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 44.5,
+        "w": 190,
+        "h": 0.6,
+        "renk": "#16a34a"
+       }
+      ]
+     },
+     "toplam": {
+      "yukMm": 27,
+      "elemanlar": [
+       {
+        "id": "v15",
+        "tur": "alan",
+        "alan": "genelToplamYaziyla",
+        "onEk": "Yalnız: ",
+        "sonEk": "",
+        "x": 0,
+        "y": 2,
+        "w": 105,
+        "h": 5,
+        "fontPt": 7.5,
+        "kalin": false,
+        "italik": true,
+        "hiza": "sol",
+        "renk": "#475569"
+       },
+       {
+        "id": "v16",
+        "tur": "alan",
+        "alan": "belgeNotu",
+        "onEk": "",
+        "sonEk": "",
+        "x": 0,
+        "y": 8,
+        "w": 105,
+        "h": 14,
+        "fontPt": 7,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v17",
+        "tur": "metin",
+        "metin": "Ara Toplam",
+        "x": 120,
+        "y": 1,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v18",
+        "tur": "alan",
+        "alan": "araToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 1,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v19",
+        "tur": "metin",
+        "metin": "İskonto",
+        "x": 120,
+        "y": 6.5,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v20",
+        "tur": "alan",
+        "alan": "iskonto",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 6.5,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v21",
+        "tur": "metin",
+        "metin": "KDV",
+        "x": 120,
+        "y": 12,
+        "w": 35,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#64748b"
+       },
+       {
+        "id": "v22",
+        "tur": "alan",
+        "alan": "kdv",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 12,
+        "w": 33,
+        "h": 5,
+        "fontPt": 8,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v23",
+        "tur": "cizgi",
+        "x": 120,
+        "y": 18,
+        "w": 70,
+        "h": 0.4,
+        "renk": "#16a34a"
+       },
+       {
+        "id": "v24",
+        "tur": "metin",
+        "metin": "GENEL TOPLAM",
+        "x": 110,
+        "y": 19.5,
+        "w": 45,
+        "h": 6,
+        "fontPt": 9.5,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#0f172a"
+       },
+       {
+        "id": "v25",
+        "tur": "alan",
+        "alan": "genelToplam",
+        "onEk": "",
+        "sonEk": "",
+        "x": 157,
+        "y": 19.5,
+        "w": 33,
+        "h": 6,
+        "fontPt": 11,
+        "kalin": true,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#16a34a"
+       }
+      ]
+     },
+     "dipnot": {
+      "yukMm": 10,
+      "elemanlar": [
+       {
+        "id": "v26",
+        "tur": "cizgi",
+        "x": 0,
+        "y": 1,
+        "w": 190,
+        "h": 0.2,
+        "renk": "#e2e8f0"
+       },
+       {
+        "id": "v27",
+        "tur": "alan",
+        "alan": "sayfa",
+        "onEk": "",
+        "sonEk": "",
+        "x": 160,
+        "y": 3,
+        "w": 30,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sag",
+        "renk": "#94a3b8"
+       },
+       {
+        "id": "v28",
+        "tur": "alan",
+        "alan": "firmaAdi",
+        "onEk": "",
+        "sonEk": " — bu belge elektronik ortamda oluşturulmuştur.",
+        "x": 0,
+        "y": 3,
+        "w": 120,
+        "h": 4,
+        "fontPt": 6.5,
+        "kalin": false,
+        "italik": false,
+        "hiza": "sol",
+        "renk": "#94a3b8"
+       }
+      ]
+     }
+    },
+    "tablo": {
+     "kolonlar": [
+      {
+       "id": "v29",
+       "alan": "sira",
+       "baslik": "#",
+       "genislikMm": 8,
+       "hiza": "orta"
+      },
+      {
+       "id": "v30",
+       "alan": "kod",
+       "baslik": "Kod",
+       "genislikMm": 22,
+       "hiza": "sol"
+      },
+      {
+       "id": "v31",
+       "alan": "ad",
+       "baslik": "Ürün / Açıklama",
+       "genislikMm": 61,
+       "hiza": "sol"
+      },
+      {
+       "id": "v32",
+       "alan": "miktar",
+       "baslik": "Miktar",
+       "genislikMm": 15,
+       "hiza": "sag"
+      },
+      {
+       "id": "v33",
+       "alan": "birim",
+       "baslik": "Birim",
+       "genislikMm": 12,
+       "hiza": "orta"
+      },
+      {
+       "id": "v34",
+       "alan": "birimFiyat",
+       "baslik": "B.Fiyat",
+       "genislikMm": 22,
+       "hiza": "sag"
+      },
+      {
+       "id": "v35",
+       "alan": "kdvOran",
+       "baslik": "KDV %",
+       "genislikMm": 12,
+       "hiza": "sag"
+      },
+      {
+       "id": "v36",
+       "alan": "tutar",
+       "baslik": "Tutar",
+       "genislikMm": 26,
+       "hiza": "sag"
+      }
+     ],
+     "baslikYukMm": 7,
+     "satirYukMm": 6,
+     "baslikFontPt": 7.5,
+     "satirFontPt": 7.5,
+     "izgara": true,
+     "baslikArkaplan": "#f1f5f9"
+    }
+   },
+   "sayfalar": [
+    {
+     "sayfa": "Sayfa 1 / 1",
+     "ogeler": [
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 0,
+       "x": 10,
+       "y": 11,
+       "w": 95,
+       "h": 8
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 1,
+       "x": 10,
+       "y": 19,
+       "w": 95,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 2,
+       "x": 120,
+       "y": 10,
+       "w": 80,
+       "h": 9
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 3,
+       "x": 120,
+       "y": 20,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 4,
+       "x": 120,
+       "y": 25.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 5,
+       "x": 120,
+       "y": 30.5,
+       "w": 80,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 6,
+       "x": 10,
+       "y": 26,
+       "w": 100,
+       "h": 26
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 7,
+       "x": 13,
+       "y": 28,
+       "w": 40,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 8,
+       "x": 13,
+       "y": 32,
+       "w": 94,
+       "h": 5.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 9,
+       "x": 13,
+       "y": 37.5,
+       "w": 94,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 10,
+       "x": 13,
+       "y": 42.5,
+       "w": 45,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 11,
+       "x": 60,
+       "y": 42.5,
+       "w": 47,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 12,
+       "x": 13,
+       "y": 47,
+       "w": 94,
+       "h": 4.5
+      },
+      {
+       "tur": "eleman",
+       "bant": "baslik",
+       "sira": 13,
+       "x": 10,
+       "y": 54.5,
+       "w": 190,
+       "h": 0.6
+      },
+      {
+       "tur": "tabloBaslik",
+       "x": 10,
+       "y": 57,
+       "w": 178,
+       "h": 7.6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 0,
+       "x": 10,
+       "y": 66,
+       "w": 105,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 1,
+       "x": 10,
+       "y": 72,
+       "w": 105,
+       "h": 14
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 2,
+       "x": 130,
+       "y": 65,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 3,
+       "x": 167,
+       "y": 65,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 4,
+       "x": 130,
+       "y": 70.5,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 5,
+       "x": 167,
+       "y": 70.5,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 6,
+       "x": 130,
+       "y": 76,
+       "w": 35,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 7,
+       "x": 167,
+       "y": 76,
+       "w": 33,
+       "h": 5
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 8,
+       "x": 130,
+       "y": 82,
+       "w": 70,
+       "h": 0.4
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 9,
+       "x": 120,
+       "y": 83.5,
+       "w": 45,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "toplam",
+       "sira": 10,
+       "x": 167,
+       "y": 83.5,
+       "w": 33,
+       "h": 6
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 0,
+       "x": 10,
+       "y": 278,
+       "w": 190,
+       "h": 0.2
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 1,
+       "x": 170,
+       "y": 280,
+       "w": 30,
+       "h": 4
+      },
+      {
+       "tur": "eleman",
+       "bant": "dipnot",
+       "sira": 2,
+       "x": 10,
+       "y": 280,
+       "w": 120,
+       "h": 4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

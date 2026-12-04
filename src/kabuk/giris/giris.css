@@ -1,0 +1,419 @@
+/* Giriş ekranı: HizliPOS'un kendi tasarımı (Hızlı Satış'ın marka panelli girişi alınmaz).
+   Renkler görünümden bağımsız sabittir: gece mavisi zemin, deniz yeşili vurgu. */
+
+.hp-giris {
+  --hp-zemin: #0a101c;
+  --hp-kart: rgba(17, 25, 40, 0.78);
+  --hp-cizgi: rgba(148, 163, 184, 0.16);
+  --hp-cizgi-guclu: rgba(148, 163, 184, 0.28);
+  --hp-alan: rgba(15, 23, 42, 0.72);
+  --hp-metin: #e6edf6;
+  --hp-ikincil: #93a1b5;
+  --hp-soluk: #64748b;
+  --hp-vurgu: #2dd4bf;
+  --hp-vurgu-koyu: #0d9488;
+  --hp-uyari: #fbbf24;
+  --hp-hata: #f87171;
+
+  position: fixed;
+  inset: 0;
+  min-width: 720px;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: var(--hp-zemin);
+  background-image:
+    radial-gradient(900px 600px at 12% 8%, rgba(45, 212, 191, 0.16), transparent 60%),
+    radial-gradient(800px 640px at 92% 96%, rgba(99, 102, 241, 0.18), transparent 60%),
+    radial-gradient(rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+  background-size: auto, auto, 22px 22px;
+  color: var(--hp-metin);
+  font-family: var(--font-sans);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.hp-giris-ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 32px;
+}
+
+.hp-giris-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+.hp-giris-saat {
+  text-align: right;
+  line-height: 1.2;
+}
+.hp-giris-saat b {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.hp-giris-saat span {
+  font-size: 12px;
+  color: var(--hp-ikincil);
+}
+
+.hp-giris-orta {
+  display: grid;
+  place-items: center;
+  padding: 0 24px;
+  min-height: 0;
+}
+
+.hp-giris-kart {
+  position: relative;
+  width: 420px;
+  box-sizing: border-box;
+  padding: 32px 32px 28px;
+  border-radius: 22px;
+  background: var(--hp-kart);
+  border: 1px solid var(--hp-cizgi);
+  box-shadow:
+    0 30px 80px -20px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+}
+.hp-giris-kart::before {
+  content: '';
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  top: -1px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--hp-vurgu), transparent);
+  opacity: 0.8;
+}
+
+.hp-giris-cip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  padding: 5px 12px 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--hp-cizgi);
+  background: rgba(15, 23, 42, 0.6);
+  font-size: 12px;
+  color: var(--hp-ikincil);
+}
+.hp-giris-cip > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hp-giris-nokta {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--hp-soluk);
+}
+.hp-giris-nokta[data-durum='dogrulandi'] {
+  background: var(--hp-vurgu);
+  box-shadow: 0 0 0 4px rgba(45, 212, 191, 0.18);
+}
+.hp-giris-nokta[data-durum='bekliyor'] {
+  background: var(--hp-uyari);
+  animation: hp-nabiz 1.2s ease-in-out infinite;
+}
+.hp-giris-nokta[data-durum='hata'] {
+  background: var(--hp-hata);
+}
+@keyframes hp-nabiz {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.hp-giris-baslik {
+  margin-top: 22px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+.hp-giris-altbaslik {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--hp-ikincil);
+}
+
+.hp-giris-etiket-satiri {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.hp-giris-etiket {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--hp-metin);
+}
+.hp-giris-baglanti {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--hp-vurgu);
+  cursor: pointer;
+}
+.hp-giris-baglanti:hover {
+  text-decoration: underline;
+}
+
+.hp-giris-alan {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid var(--hp-cizgi-guclu);
+  background: var(--hp-alan);
+  color: var(--hp-soluk);
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.hp-giris-alan:focus-within {
+  border-color: var(--hp-vurgu);
+  box-shadow: 0 0 0 4px rgba(45, 212, 191, 0.14);
+  color: var(--hp-vurgu);
+}
+.hp-giris-alan input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--hp-metin);
+  font: inherit;
+  font-size: 15px;
+}
+.hp-giris-alan input::placeholder {
+  color: var(--hp-soluk);
+}
+.hp-giris-goz {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--hp-ikincil);
+  cursor: pointer;
+}
+.hp-giris-goz:hover {
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.hp-giris-hatirla {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--hp-ikincil);
+  cursor: pointer;
+  user-select: none;
+}
+.hp-giris-hatirla input {
+  appearance: none;
+  margin: 0;
+  width: 34px;
+  height: 20px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.3);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.hp-giris-hatirla input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s;
+}
+.hp-giris-hatirla input:checked {
+  background: var(--hp-vurgu-koyu);
+}
+.hp-giris-hatirla input:checked::after {
+  transform: translateX(14px);
+}
+.hp-giris-hatirla input:focus-visible {
+  outline: 2px solid var(--hp-vurgu);
+  outline-offset: 2px;
+}
+.hp-giris-hatirla[data-kapali] {
+  opacity: 0.5;
+  cursor: default;
+}
+.hp-giris-hatirla[data-kapali] input {
+  cursor: default;
+}
+.hp-giris-sifre-kaydi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+.hp-giris-kayitli {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--hp-vurgu);
+}
+
+.hp-giris-dugme {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2dd4bf, #0d9488 55%, #0f766e);
+  color: #04201c;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 12px 28px -12px rgba(45, 212, 191, 0.7);
+  transition:
+    filter 0.15s,
+    transform 0.05s;
+}
+.hp-giris-dugme:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.hp-giris-dugme:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.hp-giris-dugme:disabled {
+  cursor: default;
+  filter: grayscale(0.7) brightness(0.7);
+  box-shadow: none;
+}
+.hp-giris-dugme:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.hp-giris-dugme[data-tur='ikincil'] {
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--hp-metin);
+  box-shadow: none;
+  height: 44px;
+}
+
+.hp-giris-mesaj {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: start;
+  margin-top: 16px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  border: 1px solid var(--hp-cizgi);
+  background: rgba(148, 163, 184, 0.08);
+  color: var(--hp-metin);
+}
+.hp-giris-mesaj[data-onem='hata'] {
+  border-color: rgba(248, 113, 113, 0.4);
+  background: rgba(248, 113, 113, 0.1);
+}
+.hp-giris-mesaj[data-onem='uyari'] {
+  border-color: rgba(251, 191, 36, 0.4);
+  background: rgba(251, 191, 36, 0.08);
+}
+.hp-giris-mesaj button {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--hp-ikincil);
+  cursor: pointer;
+}
+
+.hp-giris-not {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--hp-soluk);
+}
+
+.hp-giris-durum {
+  margin-top: 22px;
+  text-align: center;
+}
+.hp-giris-durum-simge {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  border-radius: 16px;
+  background: rgba(248, 113, 113, 0.12);
+  color: var(--hp-hata);
+}
+.hp-giris-durum h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+.hp-giris-durum p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--hp-ikincil);
+}
+.hp-giris-yol {
+  margin-top: 16px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--hp-cizgi);
+  background: rgba(2, 6, 23, 0.5);
+  text-align: left;
+  font-size: 12px;
+  color: var(--hp-ikincil);
+}
+.hp-giris-yol code {
+  display: block;
+  margin-top: 3px;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 11.5px;
+  color: var(--hp-metin);
+  overflow-wrap: anywhere;
+}
+
+.hp-giris-alt {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px;
+  font-size: 11.5px;
+  color: var(--hp-soluk);
+}
